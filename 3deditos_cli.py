@@ -116,6 +116,7 @@ def main():
     parser.add_argument("input", nargs="?", help="Ruta a modelo STL, 3MF o ensamblado")
     parser.add_argument("--info", action="store_true", help="Inspeccionar geometría, volumen y facetas del modelo")
     parser.add_argument("--gui", action="store_true", help="Abrir en el entorno gráfico Snapmaker Orca")
+    parser.add_argument("--spectrum", "--cmyk", dest="spectrum", action="store_true", help="Guía técnica y modo Full Spectrum (Mezcla de color virtual CMYK)")
     parser.add_argument("--presets", action="store_true", help="Listar los perfiles de proceso de ingeniería 3DEDITOS")
     parser.add_argument("--radar", "--watch", dest="radar", action="store_true", help="Ejecutar el Watcher de tendencias técnicas, upstream y seguridad")
 
@@ -129,6 +130,22 @@ def main():
 
     if args.presets:
         list_presets()
+        return
+
+    if args.spectrum:
+        print("\n🎨 MODO FULL SPECTRUM (MEZCLA ÓPTICA VIRTUAL CMYK) // SNAPMAKER U1")
+        print("=" * 75)
+        print(" • Principio DfAM: Mezcla óptica por superposición de capas y tramado estocástico.")
+        print(" • Asignación recomendada de bahías SnapSwap:")
+        print("   - T0: Semi-Translucent Cyan    [#00C3FF] (TD = 3.0 - 5.0 mm)")
+        print("   - T1: Semi-Translucent Magenta [#F54399] (TD = 3.5 - 6.0 mm)")
+        print("   - T2: Semi-Translucent Yellow  [#FAE727] (TD = 4.0 - 6.5 mm)")
+        print("   - T3: Semi-Translucent White   [#F5F4F2] (o Black/Gray #9199A4 para sombras)")
+        print(" • Perfil de Proceso Recomendado:")
+        print("   '0.10mm 3Deditos Full Spectrum Color Mixing @Snapmaker U1 (0.4 nozzle)'")
+        print(" • Regla de Oro: Prohibido mezclar PLA con PETG (incompatibilidad intermolecular).")
+        print("=" * 75)
+        launch_gui(args.input)
         return
 
     if args.info:

@@ -94,3 +94,32 @@ Este documento compila **exclusivamente el conocimiento técnico verificado por 
 
 > **Regla de Taller:** Para piezas continuas de PLA Matte o cualquier compuesto técnico, utilizar exclusivamente **boquillas de acero endurecido (*hardened steel*)**.
 
+
+---
+
+## 🎨 8. Tecnología Full Spectrum & Mezcla Óptica Virtual (CMYK + W/Gray)
+
+### ✅ La Regla Validada (Física Óptica y Laminación)
+* **La mezcla es óptica, no mecánica ni química:** En la Snapmaker U1, las boquillas no mezclan plástico fundido dentro de un bloque calefactor. El laminador (Snapmaker Orca) intercala y superpone filamentos semi-traslúcidos en las paredes perimetrales y capas en Z mediante tramado estocástico (*dithering*). El ojo humano integra la luz transmitida y reflejada a través de las capas para percibir un color resultante compuesto.
+* **Transmission Distance (TD) es la variable reina:** La distancia de transmisión mide la profundidad en milímetros de plástico necesaria para que el filamento bloquee por completo el paso de la luz.
+  * Filamentos opacos convencionales ($TD < 1.0\text{ mm}$): No mezclan bien; generan franjas o líneas sólidas visibles.
+  * Filamentos semi-traslúcidos calibrados ($TD = 3.0\text{ a } 6.0\text{ mm}$, como *Polymaker Panchroma* o *Snapmaker Full Spectrum PLA*): Permiten que el color de la capa subyacente interactúe con la capa exterior sin perder nitidez.
+* **Profundidad de Penetración de Color (Color Penetration Layers):**
+  * Configurar `top_color_penetration_layers: 8` y `bottom_color_penetration_layers: 6`.
+  * Esto fuerza al laminador a inyectar suficientes transiciones de color antes de llegar a la piel visible, erradicando el "sangrado" del relleno interno (*infill bleed*).
+* **Estrategia de Pared de Respaldo (*Backing Color / Inner Wall*):**
+  * Para colores brillantes y vivos: Usar blanco en la pared interna (`inner wall`) para maximizar la reflectancia lumínica hacia el exterior.
+  * Para tonos oscuros, sombras o saturación profunda: Usar gris o negro en la pared interna como respaldo absorbente.
+* **Ventaja Arquitectural del Toolchanger U1 (SnapSwap™):**
+  * A diferencia de sistemas de extrusor único con multi-material (Bambu AMS, Prusa MMU), cada cabezal (`T0`..`T3`) tiene su propia boquilla dedicada.
+  * La torre de purga (*prime tower*) en el U1 solo requiere un pequeño cebado de estabilización de presión ($\sim 25\text{ a } 35\text{ mm}^3$) y no requiere purgar miles de milímetros cúbicos de color anterior, ahorrando hasta un 90% de filamento y tiempo.
+
+### ❌ Lo Descartado (Mitos y Errores Críticos)
+* **"Intentar mezclar PLA con PETG para obtener colores":** El PETG es incompatible químicamente con el PLA (adhesión intermolecular nula). La pieza se delaminará por completo en las interfaces donde se mezclen capas de ambos materiales.
+* **"Confiar ciegamente en la vista previa del slicer":** El monitor de la PC muestra colores RGB emitidos por píxeles de luz; la pieza impresa refleja luz ambiental a través de polímeros sustractivos (CMYK). El color real impreso varía según el espesor de capa ($0.10\text{ vs } 0.16\text{ mm}$) y la temperatura del hotend (mayor temperatura aumenta ligeramente la transparencia del PLA).
+* **"Usar alturas de capa mayores a 0.20 mm":** A $0.24\text{ mm}$ o $0.28\text{ mm}$, los cordones son demasiado gruesos para permitir difusión de luz sutil, y la mezcla degenera en un patrón tosco de rayas de colores.
+
+> **Procedimiento Estándar de Configuración:**
+> 1. Asignar los 4 cabezales: `T0`: Cyan (`#00C3FF`), `T1`: Magenta (`#F54399`), `T2`: Amarillo (`#FAE727`), `T3`: Blanco (`#F5F4F2`) o Negro/Gris (`#9199A4`).
+> 2. Cargar el proceso oficial: **`0.10mm 3Deditos Full Spectrum Color Mixing @Snapmaker U1 (0.4 nozzle)`**.
+> 3. Mantener velocidad de pared exterior $\le 60\text{ mm/s}$ con aceleración a $2000\text{ mm/s}^2$ para uniformidad óptica de brillo.

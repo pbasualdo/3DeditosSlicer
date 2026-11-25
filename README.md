@@ -80,6 +80,7 @@ Todos los perfiles están inyectados nativamente en el motor (`resources/profile
 | **`0.20mm 3Deditos Kids Articulated 4Color`** | Juguetes articulados Print-in-Place y figuras multi-material. | Sin soportes en bisagras mecánicas, 6 capas de penetración de color en Z para erradicar sangrado de color (*color bleeding*). |
 | **`0.20mm 3Deditos High-Temp Carbon Engineering`** | Compuestos reforzados con fibra (PA-CF, PET-CF, ABS-GF) de alta exigencia mecánica. | Enfriamiento fan al 10–20% para máxima adherencia Z, Infill Gyroid 35% isotrópico, Brim exterior 5 mm. Homologado para boquillas 0.4/0.6/0.8 mm. |
 | **`0.28mm 3Deditos Ultra-Draft Fast Prototype`** | Prototipado veloz de volumen y encastres en 1/3 del tiempo. | Capa 0.28 mm, Infill Cross Hatch 12% (ahorro 55% filamento), 2 paredes, velocidad de relleno 240 mm/s High-Flow. |
+| **`0.10mm 3Deditos Full Spectrum Color Mixing`** | Mezcla óptica virtual de color (CMYK+Blanco/Gris) con 4 bobinas base. | Penetración profunda (8 top / 6 bottom), capa 0.10 mm, velocidad exterior 60 mm/s para control óptico de translucidez, infill overlap 15%. |
 | **`0.08mm 3Deditos Ultra-Detail Art & Miniatures`** | Litofanías de alta definición, miniaturas de colección y bustos. | Capa ultrafina 0.08 mm, costura biselada *Scarf Joint* invisible, retracción anti-stringing, velocidad exterior 40 mm/s. Homologado para 0.2/0.4 mm. |
 
 ---
