@@ -1,144 +1,144 @@
 {
-    "timestamp": "2026-11-17 13:55:04",
+    "timestamp": "2026-12-10 00:40:12",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
-            "latest_tag": "v2.4.1",
-            "release_name": "Snapmaker Orca V2.4.1 Release",
-            "published_at": "2026-10-28",
+            "latest_tag": "v2.4.2",
+            "release_name": "Snapmaker Orca V2.4.2 Release",
+            "published_at": "2026-11-27",
             "recent_commits": [
                 {
-                    "sha": "19df6ce",
-                    "date": "2026-11-16",
-                    "message": "Refresh Snapmaker Connect v1.10.0 asset hashes (#1209)"
+                    "sha": "5e55489",
+                    "date": "2026-12-01",
+                    "message": "feature revert the cache flags for linux. (#1316)"
                 },
                 {
-                    "sha": "d16d67d",
-                    "date": "2026-11-16",
-                    "message": "Refresh Snapmaker Connect v1.10.0 asset hashes"
+                    "sha": "455a4f8",
+                    "date": "2026-11-30",
+                    "message": "Merge pull request #1314 from Snapmaker/ci/disable-flatpak-cache-gnome49"
                 },
                 {
-                    "sha": "6245898",
-                    "date": "2026-11-13",
-                    "message": "Feature sync gitlab to github. (#1181)"
+                    "sha": "f394bed",
+                    "date": "2026-11-30",
+                    "message": "ci(macos): unlink zstd during deps build instead of uninstalling it (#1237)"
                 }
             ],
             "status": "ok",
-            "html_url": "https://github.com/Snapmaker/OrcaSlicer/releases/tag/v2.4.1"
+            "html_url": "https://github.com/Snapmaker/OrcaSlicer/releases/tag/v2.4.2"
         },
         "OrcaSlicer/OrcaSlicer": {
             "repo": "OrcaSlicer/OrcaSlicer",
-            "latest_tag": "v2.5.1",
-            "release_name": "OrcaSlicer V2.5.1 Official Release",
-            "published_at": "2026-11-14",
+            "latest_tag": "v2.5.3",
+            "release_name": "OrcaSlicer V2.5.3 Official Release",
+            "published_at": "2026-11-28",
             "recent_commits": [
                 {
-                    "sha": "e76b4d6",
-                    "date": "2026-11-17",
-                    "message": "Split smoothed infill corners no finer than 5 microns (#17630)"
+                    "sha": "4c3743f",
+                    "date": "2026-12-09",
+                    "message": "Copy Paint of Unchanged Faces When Remapping It After a Mesh Change (#16379)"
                 },
                 {
-                    "sha": "745207d",
-                    "date": "2026-11-17",
-                    "message": "Choose the filament each calibration prints with (#17621)"
+                    "sha": "0299b5c",
+                    "date": "2026-12-09",
+                    "message": "Send print job dialog UI Fixes / Improvements (#15714)"
                 },
                 {
-                    "sha": "47c67e1",
-                    "date": "2026-11-17",
-                    "message": "Hide a Plugin Page When the Overflow Tab Swaps It Out (#17626)"
+                    "sha": "8f7fe7b",
+                    "date": "2026-12-08",
+                    "message": "Fix data races in face neighbors, infill rotation and the conflict check (#17388)"
                 }
             ],
             "status": "ok",
-            "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.1"
+            "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
         }
     },
     "trends": [
         {
-            "title": "PLA Specs: Properties, Printing, Uses and Limitations",
-            "date": "2026-11-17",
-            "url": "https://3dprintingcanada.com/blogs/news/pla-specs-properties-printing-uses-and-limitations"
+            "title": "Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution",
+            "date": "2026-12-08",
+            "url": "https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution"
         },
         {
-            "title": "How to Check for a Clog and Clean a Nozzle With a Cold Pull",
-            "date": "2026-11-15",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-check-for-a-clog-and-clean-a-nozzle-with-a-cold-pull"
+            "title": "How to Design a 3D Printed Ice Pack That Saves Filament",
+            "date": "2026-12-07",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-design-a-3d-printed-ice-pack-that-saves-filament"
         },
         {
-            "title": "Compare bi-metal heatbreak designs for thermal performance",
-            "date": "2026-11-14",
-            "url": "https://3dprintingcanada.com/blogs/news/compare-bi-metal-heatbreak-designs-for-thermal-performance"
+            "title": "3DPC Parts for End-Use Products and Low-Volume Production",
+            "date": "2026-12-07",
+            "url": "https://3dprintingcanada.com/blogs/news/3dpc-parts-for-end-use-products-and-low-volume-production"
         },
         {
-            "title": "4 Ways to Design and Print Overhangs Without a Fan",
-            "date": "2026-11-13",
-            "url": "https://3dprintingcanada.com/blogs/news/4-ways-to-design-and-print-overhangs-without-a-fan"
+            "title": "How to Set Direct Drive Extruder Gear Tension",
+            "date": "2026-12-05",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-set-direct-drive-extruder-gear-tension"
         },
         {
-            "title": "How to Regenerate Silica Gel Desiccant in a Microwave Safely",
-            "date": "2026-11-13",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-regenerate-silica-gel-desiccant-in-a-microwave-safely"
+            "title": "3D Printed Articulated Dragons for Adults and Desks",
+            "date": "2026-12-04",
+            "url": "https://3dprintingcanada.com/blogs/news/3d-printed-articulated-dragons-for-adults-and-desks"
         },
         {
-            "title": "Improve Bed Levelling, Calibration, and Print Reliability",
-            "date": "2026-11-12",
-            "url": "https://3dprintingcanada.com/blogs/news/improve-bed-levelling-calibration-and-print-reliability"
+            "title": "Maximum Volumetric Flow Rate: Hotend Limits by Filament",
+            "date": "2026-12-03",
+            "url": "https://3dprintingcanada.com/blogs/news/maximum-volumetric-flow-rate-hotend-limits-by-filament"
         }
     ],
     "fact_checks": [
         {
-            "title": "PLA Specs: Properties, Printing, Uses and Limitations",
-            "date": "2026-11-17",
-            "url": "https://3dprintingcanada.com/blogs/news/pla-specs-properties-printing-uses-and-limitations",
-            "verdict": "APROBADO",
-            "verdict_icon": "🟢",
-            "category": "Ciencia de Materiales",
-            "scientific_basis": "Válido: Caracterización de poliláctico estándar vs modificado (PLA+ / Silk). Confirma que Silk PLA posee menor adhesión interlaminar por adición de elastómeros, requiriendo +15 °C en boquilla y -40% fan.",
-            "action": "Parámetros contrastados con la matriz de materiales de 3DEDITOS."
+            "title": "Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution",
+            "date": "2026-12-08",
+            "url": "https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
         },
         {
-            "title": "How to Check for a Clog and Clean a Nozzle With a Cold Pull",
-            "date": "2026-11-15",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-check-for-a-clog-and-clean-a-nozzle-with-a-cold-pull",
-            "verdict": "APROBADO",
-            "verdict_icon": "🟢",
-            "category": "Mantenimiento & Desatascos",
-            "scientific_basis": "Válido: El tirón en frío a temperatura de transición vítrea (Tg) extrae carbones por adherencia mecánica elástica sin dañar la geometría interior del nozzle. Prohibido usar agujas metálicas que rayen el orificio de salida.",
-            "action": "Protocolo oficial ratificado e incorporado en las guías operativas de taller."
+            "title": "How to Design a 3D Printed Ice Pack That Saves Filament",
+            "date": "2026-12-07",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-design-a-3d-printed-ice-pack-that-saves-filament",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
         },
         {
-            "title": "Compare bi-metal heatbreak designs for thermal performance",
-            "date": "2026-11-14",
-            "url": "https://3dprintingcanada.com/blogs/news/compare-bi-metal-heatbreak-designs-for-thermal-performance",
-            "verdict": "APROBADO",
-            "verdict_icon": "🟢",
-            "category": "Gestión Térmica & Hardware",
-            "scientific_basis": "Válido: Gargantas bimetálicas (cobre/aleación de titanio) minimizan la conductividad térmica axial (k ~7 W/m·K en titanio vs ~400 W/m·K en cobre), confinando la zona de fusión y previniendo Heat Creep en impresiones prolongadas.",
-            "action": "Recomendación de hardware técnico aprobada para hotends de ingeniería."
+            "title": "3DPC Parts for End-Use Products and Low-Volume Production",
+            "date": "2026-12-07",
+            "url": "https://3dprintingcanada.com/blogs/news/3dpc-parts-for-end-use-products-and-low-volume-production",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
         },
         {
-            "title": "4 Ways to Design and Print Overhangs Without a Fan",
-            "date": "2026-11-13",
-            "url": "https://3dprintingcanada.com/blogs/news/4-ways-to-design-and-print-overhangs-without-a-fan",
-            "verdict": "APROBADO_CON_CONDICIONES",
-            "verdict_icon": "🟡",
-            "category": "Reología & Enfriamiento",
-            "scientific_basis": "Condicional: Imprimir voladizos sin fan requiere desaceleración reológica drástica (Overhang Slowdown a 15-20 mm/s) y alturas de capa ultra-bajas (menor masa térmica por segmento). Solo viable en polímeros técnicos de alta Tg (ABS/ASA/PA) en cámara cerrada donde el enfriamiento forzado produce delaminación Z.",
-            "action": "Aprobado con bandera técnica: no aplicar en PLA o TPU donde el fan es mandatorio."
+            "title": "How to Set Direct Drive Extruder Gear Tension",
+            "date": "2026-12-05",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-set-direct-drive-extruder-gear-tension",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
         },
         {
-            "title": "How to Regenerate Silica Gel Desiccant in a Microwave Safely",
-            "date": "2026-11-13",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-regenerate-silica-gel-desiccant-in-a-microwave-safely",
-            "verdict": "APROBADO",
-            "verdict_icon": "🟢",
-            "category": "Cuidado de Materiales",
-            "scientific_basis": "Válido: La sílice se regenera térmicamente entre 105 °C y 120 °C. Si se sobrecalienta en microondas (>150 °C) se fracturan las perlas y pierden capacidad de adsorción por colapso de microporos.",
-            "action": "Procedimiento de regeneración de desecantes incorporado a protocolos de almacenamiento."
+            "title": "3D Printed Articulated Dragons for Adults and Desks",
+            "date": "2026-12-04",
+            "url": "https://3dprintingcanada.com/blogs/news/3d-printed-articulated-dragons-for-adults-and-desks",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
         },
         {
-            "title": "Improve Bed Levelling, Calibration, and Print Reliability",
-            "date": "2026-11-12",
-            "url": "https://3dprintingcanada.com/blogs/news/improve-bed-levelling-calibration-and-print-reliability",
+            "title": "Maximum Volumetric Flow Rate: Hotend Limits by Filament",
+            "date": "2026-12-03",
+            "url": "https://3dprintingcanada.com/blogs/news/maximum-volumetric-flow-rate-hotend-limits-by-filament",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
@@ -152,12 +152,16 @@
         "status_code": 200
     },
     "local_audit": {
-        "total": 7,
-        "passed": 7,
+        "total": 8,
+        "passed": 8,
         "failed": 0,
         "profiles": [
             {
                 "file": "0.08mm 3Deditos Ultra-Detail Art & Miniatures @Snapmaker U1 (0.4 nozzle).json",
+                "valid": true
+            },
+            {
+                "file": "0.10mm 3Deditos Full Spectrum Color Mixing @Snapmaker U1 (0.4 nozzle).json",
                 "valid": true
             },
             {

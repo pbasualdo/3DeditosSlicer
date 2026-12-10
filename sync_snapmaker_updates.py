@@ -98,6 +98,14 @@ def run_sync():
         print(f"⚠️ Alerta en Wiki U1: {wiki_info}")
 
     # 3. Generar Informe Técnico Markdown
+    if is_newer:
+        actions_text = "1. Descargar nueva versión portable y migrar perfiles de proceso '3Deditos'."
+    else:
+        actions_text = (
+            "1. Mantener los 4 perfiles de proceso 3DEDITOS vigentes en V2.4.1.\n"
+            "2. Validar periódicamente compatibilidad de G-code con Klipper."
+        )
+
     report_content = f"""# 📋 3DeditosSlicer // Registro Semanal de Sincronización
 
 > **Fecha de ejecución:** `{now_str}`  
@@ -131,7 +139,7 @@ def run_sync():
 ---
 
 ## 🎯 Acciones para 3DEDITOS:
-{"1. Descargar nueva versión portable y migrar perfiles de proceso '3Deditos'." if is_newer else "1. Mantener los 4 perfiles de proceso 3DEDITOS vigentes en V2.4.1.\\n2. Validar periódicamente compatibilidad de G-code con Klipper."}
+{actions_text}
 """
 
     with open(REPORT_FILE, "w", encoding="utf-8") as f:
