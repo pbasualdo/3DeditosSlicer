@@ -4,23 +4,22 @@
   <img src="assets/logo.png" alt="3Deditos Logo" width="180"/>
 </p>
 
-> **Especialista:** **3DEDITOS** (Additive Manufacturing & Slicing Specialist)  
+> **Especialista:** **3DEDITOS** (Code-to-CAD, DfAM & Additive Manufacturing Specialist)  
 > **Motor Base:** [Snapmaker Orca V2.4.1 Portable](https://github.com/Snapmaker/OrcaSlicer) (Upstream OrcaSlicer / AGPLv3)  
-> **Hardware Objetivo:** **Snapmaker U1** CoreXY Toolchanger (4 Cabezales Autónomos SnapSwap™).
+> **Hardware Objetivo:** **Snapmaker U1** CoreXY Toolchanger (4 Cabezales Autónomos SnapSwap™ — `270 × 270 × 270 mm`).
 
 ---
 
 ## 🎯 ¿Qué es 3DeditosSlicer?
 
-Es una suite personalizada de slicing y preparación de impresión para la **Snapmaker U1**, mantenida con el apoyo del agente de IA **3DEDITOS**.
+Es la suite oficial de diseño DfAM, slicing y preparación de impresión para la **Snapmaker U1**, mantenida junto al agente especialista **3DEDITOS**.
 
-> [!NOTE]
-> **Alcance del Agente:** Por el momento, **3DEDITOS no modela ni diseña piezas 3D**. Vos traés tus propios modelos (diseñados en tu software CAD preferido o descargados de repositorios como Printables o MakerWorld) y 3DEDITOS se encarga de:
-> * Auditar dimensiones, estanqueidad de malla (*manifold*) y volumen.
-> * Calibrar tolerancias mecánicas de encastre (holgura predeterminada de `0.2 mm`).
-> * Configurar soportes disímiles Zero-Gap (`Top Z = 0.0 mm`) entre **PLA y PETG**.
-> * Optimizar la unión interfacial en sobremoldeados rígido + elástico (**PETG + TPU 95A/90A**).
-> * Reforzar la estabilidad de la Prime Tower con costillas internas (`rib`).
+> [!TIP]
+> **Alcance Actual del Agente (End-to-End):** **3DEDITOS** cubre todo el flujo desde el diseño paramétrico hasta el `.3mf` listo para imprimir:
+> * **Modelado Paramétrico (Code-to-CAD):** Generación de sólidos estancos (*manifold*) en Python (`OCP` / CadQuery / Build123d) y OpenSCAD, exportando **STEP**, **STL** y **3MF** multi-material nativos para Snapmaker U1.
+> * **Pipeline Híbrido con IA 3D Local:** Integración con **TRELLIS.cpp CUDA (Trellis Studio)** para generar mallas `.glb` locales y ajustar tolerancias mecánicas en CAD.
+> * **Empaquetado Automatizado `.3mf`:** Generación directa de placas listas para slicer (`Metadata/project_settings.config` + `model_settings.config`) con piezas orientadas planas en cama `270 × 270 mm`.
+> * **Auditoría y Calibración DfAM:** Verificación de dimensiones, volumen, holguras de encastre (`0.2 mm`), soportes disímiles Zero-Gap (`PLA + PETG`), sobremoldeado `PETG + TPU 95A/90A`, mezcla óptica `Full Spectrum` y refuerzo de Prime Tower (`rib`).
 
 ---
 
@@ -59,12 +58,23 @@ volume = 9,791.99 mm³
 python 3deditos_cli.py --presets
 ```
 
-### 4. Escaneo de Radar & Watcher de Tendencias Técnicas
-Monitorea en tiempo real los upstream oficiales (GitHub releases de Snapmaker y Orca), guías técnicas de laboratorio (3D Printing Canada feed) y audita la seguridad física local:
+### 4. Escaneo de Radar & Watcher Diario con Fact-Check Científico
+Monitorea en **frecuencia diaria** los upstream oficiales (GitHub releases de Snapmaker y Orca), filtra guías técnicas mediante un pipeline de verificación científica pre-ingesta y audita la seguridad física local de los 8 perfiles:
 ```powershell
 python 3deditos_cli.py --radar
 ```
-Consulte el reporte generado en: [`docs/WATCHER_RADAR.md`](docs/WATCHER_RADAR.md)
+Consulte el reporte vivo en: [`docs/WATCHER_RADAR.md`](docs/WATCHER_RADAR.md)
+
+---
+
+## 🗂️ Catálogo de Producción & Proyectos `.3mf` (Ecosistema `3d/designs/`)
+
+Las familias activas diseñadas y empaquetadas con **3DeditosSlicer** para Snapmaker U1 incluyen:
+
+* **Adaptadores de Batería 18V/20V (8 modelos · 16 placas `.3mf` Standard & LVC):** Bosch→Makita, DeWalt→Einhell, DeWalt→Makita, Einhell→Makita, Makita→DeWalt, Milwaukee→DeWalt, Milwaukee→Makita y Stanley V20→Makita (ambas tapas planas en cama con perfil `0.20mm 3Deditos Mechanical`).
+* **Ecosistema de Bobinas & Spool Racks:** Kit de Expansión compatible con Spool Holder Snapmaker, Rack Universal Regulable 4 Rollos (35–95 mm), Refill Spool 200 mm y tags identificatorios.
+* **Robótica Bimaterial & Ingeniería Mecánica:** Dedos FinRay sobremoldeados (`PETG + TPU 96A`), pasacables FlexiLink, repuestos automotores y soportes de batería Stealth.
+* **Concursos & Multi-Color Snapmaker U1:** Calendario Mecánico Perpetuo 2027, Posavasos Holiday 2027 y figuras articuladas Print-in-Place multi-cabezal.
 
 ---
 
@@ -125,6 +135,7 @@ Para evitar mitos y garantizar resultados de grado industrial, la suite incorpor
 ├── README.md                                  # Este manual técnico
 ├── docs/
 │   ├── DFAM_ENGINEERING_RULES.md              # Manual técnico DfAM y reglas de taller validadas
-│   └── WATCHER_RADAR.md                       # Radar vivo de tendencias técnicas y software
-└── profiles/process/                          # Presets maestros versionados de 3DEDITOS
+│   ├── WATCHER_RADAR.md                       # Radar vivo de tendencias técnicas y software
+│   └── watcher_state.json                     # Estado persistente del watcher diario
+└── profiles/process/                          # 8 presets maestros versionados de 3DEDITOS
 ```
