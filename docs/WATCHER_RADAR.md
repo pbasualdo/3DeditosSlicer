@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-10 12:08:28`  
+> **Última Actualización Automática:** `2026-12-11 02:30:25`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.3` *(Publicado: 2026-11-28)*
 * **Últimos Commits de Innovación:**
-  * `3000436` (2026-12-10): fix: wrap relevant code with SLIC3R_CAD flag (#18273)
-  * `4c3743f` (2026-12-09): Copy Paint of Unchanged Faces When Remapping It After a Mesh Change (#16379)
-  * `0299b5c` (2026-12-09): Send print job dialog UI Fixes / Improvements (#15714)
+  * `fe7e561` (2026-12-10): Show a neutral thumbnail placeholder for printers of other vendors than Bambu Lab (#17785)
+  * `a0f0b0d` (2026-12-10): Feature: Add interactive editor for small area flow compensation model (#15603)
+  * `43e19fe` (2026-12-10): ENH: 12-hour time format option, and day offset and "Finished" / "Almost complete" for the print end time (#16467)
 
 ---
 

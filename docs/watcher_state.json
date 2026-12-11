@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-10 12:08:27",
+    "timestamp": "2026-12-11 02:30:24",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-11-28",
             "recent_commits": [
                 {
-                    "sha": "3000436",
+                    "sha": "fe7e561",
                     "date": "2026-12-10",
-                    "message": "fix: wrap relevant code with SLIC3R_CAD flag (#18273)"
+                    "message": "Show a neutral thumbnail placeholder for printers of other vendors than Bambu Lab (#17785)"
                 },
                 {
-                    "sha": "4c3743f",
-                    "date": "2026-12-09",
-                    "message": "Copy Paint of Unchanged Faces When Remapping It After a Mesh Change (#16379)"
+                    "sha": "a0f0b0d",
+                    "date": "2026-12-10",
+                    "message": "Feature: Add interactive editor for small area flow compensation model (#15603)"
                 },
                 {
-                    "sha": "0299b5c",
-                    "date": "2026-12-09",
-                    "message": "Send print job dialog UI Fixes / Improvements (#15714)"
+                    "sha": "43e19fe",
+                    "date": "2026-12-10",
+                    "message": "ENH: 12-hour time format option, and day offset and \"Finished\" / \"Almost complete\" for the print end time (#16467)"
                 }
             ],
             "status": "ok",
