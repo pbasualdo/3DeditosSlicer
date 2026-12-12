@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-11 02:30:25`  
+> **Última Actualización Automática:** `2026-12-12 02:21:19`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire (`2026-12-10`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire)
 
 ### ⚪ Ferrule Crimping: Choosing Terminals and Inspecting Connections (`2026-12-09`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-set-direct-drive-extruder-gear-tension)
 
-### ⚪ 3D Printed Articulated Dragons for Adults and Desks (`2026-12-04`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/3d-printed-articulated-dragons-for-adults-and-desks)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.3` *(Publicado: 2026-11-28)*
 * **Últimos Commits de Innovación:**
-  * `fe7e561` (2026-12-10): Show a neutral thumbnail placeholder for printers of other vendors than Bambu Lab (#17785)
-  * `a0f0b0d` (2026-12-10): Feature: Add interactive editor for small area flow compensation model (#15603)
-  * `43e19fe` (2026-12-10): ENH: 12-hour time format option, and day offset and "Finished" / "Almost complete" for the print end time (#16467)
+  * `007bff5` (2026-12-11): Drop X/Y size compensation when fuzzy skin painting applies (#18136)
+  * `dc391d0` (2026-12-11): Select the print host's printer after switching to another printer agent (#17788)
+  * `cb77c8f` (2026-12-11): fix: restore LAN send and print for Creality K-series printers (#18138)
 
 ---
 

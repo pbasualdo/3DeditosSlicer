@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-11 02:30:24",
+    "timestamp": "2026-12-12 02:21:17",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-11-28",
             "recent_commits": [
                 {
-                    "sha": "fe7e561",
-                    "date": "2026-12-10",
-                    "message": "Show a neutral thumbnail placeholder for printers of other vendors than Bambu Lab (#17785)"
+                    "sha": "007bff5",
+                    "date": "2026-12-11",
+                    "message": "Drop X/Y size compensation when fuzzy skin painting applies (#18136)"
                 },
                 {
-                    "sha": "a0f0b0d",
-                    "date": "2026-12-10",
-                    "message": "Feature: Add interactive editor for small area flow compensation model (#15603)"
+                    "sha": "dc391d0",
+                    "date": "2026-12-11",
+                    "message": "Select the print host's printer after switching to another printer agent (#17788)"
                 },
                 {
-                    "sha": "43e19fe",
-                    "date": "2026-12-10",
-                    "message": "ENH: 12-hour time format option, and day offset and \"Finished\" / \"Almost complete\" for the print end time (#16467)"
+                    "sha": "cb77c8f",
+                    "date": "2026-12-11",
+                    "message": "fix: restore LAN send and print for Creality K-series printers (#18138)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire",
+            "date": "2026-12-10",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire"
+        },
         {
             "title": "Ferrule Crimping: Choosing Terminals and Inspecting Connections",
             "date": "2026-12-09",
@@ -77,14 +82,19 @@
             "title": "How to Set Direct Drive Extruder Gear Tension",
             "date": "2026-12-05",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-set-direct-drive-extruder-gear-tension"
-        },
-        {
-            "title": "3D Printed Articulated Dragons for Adults and Desks",
-            "date": "2026-12-04",
-            "url": "https://3dprintingcanada.com/blogs/news/3d-printed-articulated-dragons-for-adults-and-desks"
         }
     ],
     "fact_checks": [
+        {
+            "title": "How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire",
+            "date": "2026-12-10",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Ferrule Crimping: Choosing Terminals and Inspecting Connections",
             "date": "2026-12-09",
@@ -129,16 +139,6 @@
             "title": "How to Set Direct Drive Extruder Gear Tension",
             "date": "2026-12-05",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-set-direct-drive-extruder-gear-tension",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "3D Printed Articulated Dragons for Adults and Desks",
-            "date": "2026-12-04",
-            "url": "https://3dprintingcanada.com/blogs/news/3d-printed-articulated-dragons-for-adults-and-desks",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
