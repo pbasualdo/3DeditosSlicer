@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-12 02:21:19`  
+> **Última Actualización Automática:** `2026-12-13 01:03:28`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.3` *(Publicado: 2026-11-28)*
 * **Últimos Commits de Innovación:**
-  * `007bff5` (2026-12-11): Drop X/Y size compensation when fuzzy skin painting applies (#18136)
-  * `dc391d0` (2026-12-11): Select the print host's printer after switching to another printer agent (#17788)
-  * `cb77c8f` (2026-12-11): fix: restore LAN send and print for Creality K-series printers (#18138)
+  * `9b47441` (2026-12-12): Stop macOS rewriting text in every G-code field (#18094)
+  * `730ce72` (2026-12-12): Fix the preset delete button showing for system presets and missing for user presets (#18357)
+  * `6d8bd57` (2026-12-12): Show the QIDI external spool in the print dialog on current firmware (#18336)
 
 ---
 
