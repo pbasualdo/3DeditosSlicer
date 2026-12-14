@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-13 01:03:28`  
+> **Última Actualización Automática:** `2026-12-14 00:44:00`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ How to Fix a Rough 3D Print Top Layer for a Smoother Finish (`2026-12-12`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-fix-a-rough-3d-print-top-layer-for-a-smoother-finish)
 
 ### ⚪ How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire (`2026-12-10`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/3dpc-parts-for-end-use-products-and-low-volume-production)
 
-### ⚪ How to Set Direct Drive Extruder Gear Tension (`2026-12-05`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-set-direct-drive-extruder-gear-tension)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.3` *(Publicado: 2026-11-28)*
 * **Últimos Commits de Innovación:**
-  * `9b47441` (2026-12-12): Stop macOS rewriting text in every G-code field (#18094)
-  * `730ce72` (2026-12-12): Fix the preset delete button showing for system presets and missing for user presets (#18357)
-  * `6d8bd57` (2026-12-12): Show the QIDI external spool in the print dialog on current firmware (#18336)
+  * `ebdb5e4` (2026-12-13): Sovol Zero: keep the start purge on the bed (#18360)
+  * `c0dc965` (2026-12-13): Fix Prusa bed temperatures on Textured PEI and match PrusaSlicer (#18331)
+  * `03ad350` (2026-12-13): Fix bed shape crash when closing with invalid input (#18356)
 
 ---
 
