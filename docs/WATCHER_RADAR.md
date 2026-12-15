@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-14 00:44:00`  
+> **Última Actualización Automática:** `2026-12-15 06:28:25`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,18 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Layer separation: how to prevent and fix weak 3D print bonds (`2026-12-14`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds)
+
+### ⚪ How to Adjust Top Layers to Remedy Pillowing Holes (`2026-12-13`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes)
 
 ### ⚪ How to Fix a Rough 3D Print Top Layer for a Smoother Finish (`2026-12-12`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -36,18 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution)
 
-### ⚪ How to Design a 3D Printed Ice Pack That Saves Filament (`2026-12-07`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-design-a-3d-printed-ice-pack-that-saves-filament)
-
-### ⚪ 3DPC Parts for End-Use Products and Low-Volume Production (`2026-12-07`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/3dpc-parts-for-end-use-products-and-low-volume-production)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -62,11 +62,11 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
   * `f394bed` (2026-11-30): ci(macos): unlink zstd during deps build instead of uninstalling it (#1237)
 
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
-* **Último Release Global:** `v2.5.3` *(Publicado: 2026-11-28)*
+* **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `ebdb5e4` (2026-12-13): Sovol Zero: keep the start purge on the bed (#18360)
-  * `c0dc965` (2026-12-13): Fix Prusa bed temperatures on Textured PEI and match PrusaSlicer (#18331)
-  * `03ad350` (2026-12-13): Fix bed shape crash when closing with invalid input (#18356)
+  * `ecf2438` (2026-12-15): Make Fuzzy Skin Repeat From One Slice to the Next (#17948)
+  * `b2075b1` (2026-12-15): Let the camera player open HTTP-FLV streams (#17784)
+  * `58ebd99` (2026-12-15): Keep the Only Bead of a Small Near-Square or Near-Round Outline With Arachne (#17850)
 
 ---
 

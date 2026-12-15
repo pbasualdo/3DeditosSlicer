@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-14 00:43:58",
+    "timestamp": "2026-12-15 06:28:22",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -28,31 +28,41 @@
         },
         "OrcaSlicer/OrcaSlicer": {
             "repo": "OrcaSlicer/OrcaSlicer",
-            "latest_tag": "v2.5.3",
-            "release_name": "OrcaSlicer V2.5.3 Official Release",
-            "published_at": "2026-11-28",
+            "latest_tag": "v2.5.4",
+            "release_name": "OrcaSlicer V2.5.4 Official Release",
+            "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "ebdb5e4",
-                    "date": "2026-12-13",
-                    "message": "Sovol Zero: keep the start purge on the bed (#18360)"
+                    "sha": "ecf2438",
+                    "date": "2026-12-15",
+                    "message": "Make Fuzzy Skin Repeat From One Slice to the Next (#17948)"
                 },
                 {
-                    "sha": "c0dc965",
-                    "date": "2026-12-13",
-                    "message": "Fix Prusa bed temperatures on Textured PEI and match PrusaSlicer (#18331)"
+                    "sha": "b2075b1",
+                    "date": "2026-12-15",
+                    "message": "Let the camera player open HTTP-FLV streams (#17784)"
                 },
                 {
-                    "sha": "03ad350",
-                    "date": "2026-12-13",
-                    "message": "Fix bed shape crash when closing with invalid input (#18356)"
+                    "sha": "58ebd99",
+                    "date": "2026-12-15",
+                    "message": "Keep the Only Bead of a Small Near-Square or Near-Round Outline With Arachne (#17850)"
                 }
             ],
             "status": "ok",
-            "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
+            "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4"
         }
     },
     "trends": [
+        {
+            "title": "Layer separation: how to prevent and fix weak 3D print bonds",
+            "date": "2026-12-14",
+            "url": "https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds"
+        },
+        {
+            "title": "How to Adjust Top Layers to Remedy Pillowing Holes",
+            "date": "2026-12-13",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes"
+        },
         {
             "title": "How to Fix a Rough 3D Print Top Layer for a Smoother Finish",
             "date": "2026-12-12",
@@ -72,19 +82,29 @@
             "title": "Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution",
             "date": "2026-12-08",
             "url": "https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution"
-        },
-        {
-            "title": "How to Design a 3D Printed Ice Pack That Saves Filament",
-            "date": "2026-12-07",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-design-a-3d-printed-ice-pack-that-saves-filament"
-        },
-        {
-            "title": "3DPC Parts for End-Use Products and Low-Volume Production",
-            "date": "2026-12-07",
-            "url": "https://3dprintingcanada.com/blogs/news/3dpc-parts-for-end-use-products-and-low-volume-production"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Layer separation: how to prevent and fix weak 3D print bonds",
+            "date": "2026-12-14",
+            "url": "https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
+        {
+            "title": "How to Adjust Top Layers to Remedy Pillowing Holes",
+            "date": "2026-12-13",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How to Fix a Rough 3D Print Top Layer for a Smoother Finish",
             "date": "2026-12-12",
@@ -119,26 +139,6 @@
             "title": "Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution",
             "date": "2026-12-08",
             "url": "https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Design a 3D Printed Ice Pack That Saves Filament",
-            "date": "2026-12-07",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-design-a-3d-printed-ice-pack-that-saves-filament",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "3DPC Parts for End-Use Products and Low-Volume Production",
-            "date": "2026-12-07",
-            "url": "https://3dprintingcanada.com/blogs/news/3dpc-parts-for-end-use-products-and-low-volume-production",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
