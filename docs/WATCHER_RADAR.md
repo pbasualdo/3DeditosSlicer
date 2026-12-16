@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-15 06:28:25`  
+> **Última Actualización Automática:** `2026-12-16 04:15:13`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ How to Find the Cause of Under-extrusion After a Filament Change (`2026-12-15`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change)
 
 ### ⚪ Layer separation: how to prevent and fix weak 3D print bonds (`2026-12-14`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/ferrule-crimping-choosing-terminals-and-inspecting-connections)
 
-### ⚪ Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution (`2026-12-08`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `ecf2438` (2026-12-15): Make Fuzzy Skin Repeat From One Slice to the Next (#17948)
-  * `b2075b1` (2026-12-15): Let the camera player open HTTP-FLV streams (#17784)
-  * `58ebd99` (2026-12-15): Keep the Only Bead of a Small Near-Square or Near-Round Outline With Arachne (#17850)
+  * `35bfd26` (2026-12-15): Change "Wipe tower" option label to "Prime tower" (#14913)
+  * `141f84e` (2026-12-15): Feature: Allowing overhang speed to be higher than outer wall speed + added a speed for overhangs less than 10% (#16171)
+  * `139e661` (2026-12-15): Fix Material Type and Nozzle Hardness of Reinforced Filament Presets (#17821)
 
 ---
 

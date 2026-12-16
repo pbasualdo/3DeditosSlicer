@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-15 06:28:22",
+    "timestamp": "2026-12-16 04:15:11",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "ecf2438",
+                    "sha": "35bfd26",
                     "date": "2026-12-15",
-                    "message": "Make Fuzzy Skin Repeat From One Slice to the Next (#17948)"
+                    "message": "Change \"Wipe tower\" option label to \"Prime tower\" (#14913)"
                 },
                 {
-                    "sha": "b2075b1",
+                    "sha": "141f84e",
                     "date": "2026-12-15",
-                    "message": "Let the camera player open HTTP-FLV streams (#17784)"
+                    "message": "Feature: Allowing overhang speed to be higher than outer wall speed + added a speed for overhangs less than 10% (#16171)"
                 },
                 {
-                    "sha": "58ebd99",
+                    "sha": "139e661",
                     "date": "2026-12-15",
-                    "message": "Keep the Only Bead of a Small Near-Square or Near-Round Outline With Arachne (#17850)"
+                    "message": "Fix Material Type and Nozzle Hardness of Reinforced Filament Presets (#17821)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "How to Find the Cause of Under-extrusion After a Filament Change",
+            "date": "2026-12-15",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change"
+        },
         {
             "title": "Layer separation: how to prevent and fix weak 3D print bonds",
             "date": "2026-12-14",
@@ -77,14 +82,19 @@
             "title": "Ferrule Crimping: Choosing Terminals and Inspecting Connections",
             "date": "2026-12-09",
             "url": "https://3dprintingcanada.com/blogs/news/ferrule-crimping-choosing-terminals-and-inspecting-connections"
-        },
-        {
-            "title": "Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution",
-            "date": "2026-12-08",
-            "url": "https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution"
         }
     ],
     "fact_checks": [
+        {
+            "title": "How to Find the Cause of Under-extrusion After a Filament Change",
+            "date": "2026-12-15",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Layer separation: how to prevent and fix weak 3D print bonds",
             "date": "2026-12-14",
@@ -129,16 +139,6 @@
             "title": "Ferrule Crimping: Choosing Terminals and Inspecting Connections",
             "date": "2026-12-09",
             "url": "https://3dprintingcanada.com/blogs/news/ferrule-crimping-choosing-terminals-and-inspecting-connections",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Anti-backlash nut upgrade examples by lead-screw pitch and Z-axis resolution",
-            "date": "2026-12-08",
-            "url": "https://3dprintingcanada.com/blogs/news/anti-backlash-nut-upgrade-examples-by-lead-screw-pitch-and-z-axis-resolution",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
