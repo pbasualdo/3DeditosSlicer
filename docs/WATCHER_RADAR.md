@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-16 04:15:13`  
+> **Última Actualización Automática:** `2026-12-16 19:24:10`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `35bfd26` (2026-12-15): Change "Wipe tower" option label to "Prime tower" (#14913)
-  * `141f84e` (2026-12-15): Feature: Allowing overhang speed to be higher than outer wall speed + added a speed for overhangs less than 10% (#16171)
-  * `139e661` (2026-12-15): Fix Material Type and Nozzle Hardness of Reinforced Filament Presets (#17821)
+  * `def6299` (2026-12-16): CLI: default curr_bed_type from the printer, as the GUI does (#15598)
+  * `580338b` (2026-12-16): Design: change a feature in place, and say when a call repeats one (feature_edit on sketch dimensions, edit replies, recreate warning, wipe guard) (#18341)
+  * `f6f6d4d` (2026-12-16): Fix Elegoo Reinforced Filament Densities, Plate and Nozzle Ranges (#17822)
 
 ---
 
