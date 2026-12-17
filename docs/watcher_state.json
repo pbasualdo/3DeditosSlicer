@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-16 19:24:08",
+    "timestamp": "2026-12-17 15:42:58",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "def6299",
-                    "date": "2026-12-16",
-                    "message": "CLI: default curr_bed_type from the printer, as the GUI does (#15598)"
+                    "sha": "b493101",
+                    "date": "2026-12-17",
+                    "message": "Add option for Color blind friendly colors and improve color use for painting, measure, cut (#17919)"
                 },
                 {
-                    "sha": "580338b",
-                    "date": "2026-12-16",
-                    "message": "Design: change a feature in place, and say when a call repeats one (feature_edit on sketch dimensions, edit replies, recreate warning, wipe guard) (#18341)"
+                    "sha": "f26310a",
+                    "date": "2026-12-17",
+                    "message": "Fit the bridge lines between the walls at any bridge density (#18452)"
                 },
                 {
-                    "sha": "f6f6d4d",
-                    "date": "2026-12-16",
-                    "message": "Fix Elegoo Reinforced Filament Densities, Plate and Nozzle Ranges (#17822)"
+                    "sha": "fd5192d",
+                    "date": "2026-12-17",
+                    "message": "Add NOVTAU filament profiles (#17509)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Extrusion System Components for Choosing the Right Equipment",
+            "date": "2026-12-17",
+            "url": "https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment"
+        },
         {
             "title": "How to Find the Cause of Under-extrusion After a Filament Change",
             "date": "2026-12-15",
@@ -77,14 +82,19 @@
             "title": "How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire",
             "date": "2026-12-10",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire"
-        },
-        {
-            "title": "Ferrule Crimping: Choosing Terminals and Inspecting Connections",
-            "date": "2026-12-09",
-            "url": "https://3dprintingcanada.com/blogs/news/ferrule-crimping-choosing-terminals-and-inspecting-connections"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Extrusion System Components for Choosing the Right Equipment",
+            "date": "2026-12-17",
+            "url": "https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How to Find the Cause of Under-extrusion After a Filament Change",
             "date": "2026-12-15",
@@ -129,16 +139,6 @@
             "title": "How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire",
             "date": "2026-12-10",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Ferrule Crimping: Choosing Terminals and Inspecting Connections",
-            "date": "2026-12-09",
-            "url": "https://3dprintingcanada.com/blogs/news/ferrule-crimping-choosing-terminals-and-inspecting-connections",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
