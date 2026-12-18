@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-17 15:42:58",
+    "timestamp": "2026-12-18 15:41:26",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "b493101",
-                    "date": "2026-12-17",
-                    "message": "Add option for Color blind friendly colors and improve color use for painting, measure, cut (#17919)"
+                    "sha": "5507f8c",
+                    "date": "2026-12-18",
+                    "message": "Fix a timing flake in the plugin refresh order test (#18486)"
                 },
                 {
-                    "sha": "f26310a",
-                    "date": "2026-12-17",
-                    "message": "Fit the bridge lines between the walls at any bridge density (#18452)"
+                    "sha": "96c4acf",
+                    "date": "2026-12-18",
+                    "message": "Open the printer's web interface in Device (Web) for Moonraker printer agents (#17893)"
                 },
                 {
-                    "sha": "fd5192d",
-                    "date": "2026-12-17",
-                    "message": "Add NOVTAU filament profiles (#17509)"
+                    "sha": "e4e67ce",
+                    "date": "2026-12-18",
+                    "message": "Describe multi-material hardware in one machine topology, for any printer that takes a filament map (#18408)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
+            "date": "2026-12-17",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin"
+        },
         {
             "title": "Extrusion System Components for Choosing the Right Equipment",
             "date": "2026-12-17",
@@ -77,14 +82,19 @@
             "title": "How to Fix a Rough 3D Print Top Layer for a Smoother Finish",
             "date": "2026-12-12",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-a-rough-3d-print-top-layer-for-a-smoother-finish"
-        },
-        {
-            "title": "How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire",
-            "date": "2026-12-10",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire"
         }
     ],
     "fact_checks": [
+        {
+            "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
+            "date": "2026-12-17",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Extrusion System Components for Choosing the Right Equipment",
             "date": "2026-12-17",
@@ -129,16 +139,6 @@
             "title": "How to Fix a Rough 3D Print Top Layer for a Smoother Finish",
             "date": "2026-12-12",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-a-rough-3d-print-top-layer-for-a-smoother-finish",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire",
-            "date": "2026-12-10",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",

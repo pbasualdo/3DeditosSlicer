@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-17 15:43:00`  
+> **Última Actualización Automática:** `2026-12-18 15:41:28`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ How to Make Ergonomic Grip Parts with Fuzzy Skin (`2026-12-17`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin)
 
 ### ⚪ Extrusion System Components for Choosing the Right Equipment (`2026-12-17`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-fix-a-rough-3d-print-top-layer-for-a-smoother-finish)
 
-### ⚪ How to Fix Intermittent Temperature Errors from a Broken Thermistor Wire (`2026-12-10`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-fix-intermittent-temperature-errors-from-a-broken-thermistor-wire)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `b493101` (2026-12-17): Add option for Color blind friendly colors and improve color use for painting, measure, cut (#17919)
-  * `f26310a` (2026-12-17): Fit the bridge lines between the walls at any bridge density (#18452)
-  * `fd5192d` (2026-12-17): Add NOVTAU filament profiles (#17509)
+  * `5507f8c` (2026-12-18): Fix a timing flake in the plugin refresh order test (#18486)
+  * `96c4acf` (2026-12-18): Open the printer's web interface in Device (Web) for Moonraker printer agents (#17893)
+  * `e4e67ce` (2026-12-18): Describe multi-material hardware in one machine topology, for any printer that takes a filament map (#18408)
 
 ---
 
