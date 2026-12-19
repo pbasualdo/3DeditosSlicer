@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-18 15:41:26",
+    "timestamp": "2026-12-19 14:56:14",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "5507f8c",
-                    "date": "2026-12-18",
-                    "message": "Fix a timing flake in the plugin refresh order test (#18486)"
+                    "sha": "59a25c9",
+                    "date": "2026-12-19",
+                    "message": "Add in-app updater with Stable and Pre-Release channels (#17472)"
                 },
                 {
-                    "sha": "96c4acf",
-                    "date": "2026-12-18",
-                    "message": "Open the printer's web interface in Device (Web) for Moonraker printer agents (#17893)"
+                    "sha": "906a857",
+                    "date": "2026-12-19",
+                    "message": "Fix small support perimeter settings set on objects and modifiers (#18451)"
                 },
                 {
-                    "sha": "e4e67ce",
-                    "date": "2026-12-18",
-                    "message": "Describe multi-material hardware in one machine topology, for any printer that takes a filament map (#18408)"
+                    "sha": "b527c18",
+                    "date": "2026-12-19",
+                    "message": "H3C split 2/5: slice against the hotends the rack holds, write slice_info (fixes 0502-4010) (#18404)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
+            "date": "2026-12-19",
+            "url": "https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles"
+        },
         {
             "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
             "date": "2026-12-17",
@@ -77,14 +82,19 @@
             "title": "How to Adjust Top Layers to Remedy Pillowing Holes",
             "date": "2026-12-13",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes"
-        },
-        {
-            "title": "How to Fix a Rough 3D Print Top Layer for a Smoother Finish",
-            "date": "2026-12-12",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-a-rough-3d-print-top-layer-for-a-smoother-finish"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
+            "date": "2026-12-19",
+            "url": "https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
             "date": "2026-12-17",
@@ -129,16 +139,6 @@
             "title": "How to Adjust Top Layers to Remedy Pillowing Holes",
             "date": "2026-12-13",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Fix a Rough 3D Print Top Layer for a Smoother Finish",
-            "date": "2026-12-12",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-fix-a-rough-3d-print-top-layer-for-a-smoother-finish",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
