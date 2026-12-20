@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-19 14:56:15`  
+> **Última Actualización Automática:** `2026-12-20 15:10:49`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ How Variable Layer Height Settings Affect Print Speed and Detail (`2026-12-19`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-variable-layer-height-settings-affect-print-speed-and-detail)
 
 ### ⚪ Monochrome LCD Lifespan and How to Fix Protector Bubbles (`2026-12-19`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds)
 
-### ⚪ How to Adjust Top Layers to Remedy Pillowing Holes (`2026-12-13`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `59a25c9` (2026-12-19): Add in-app updater with Stable and Pre-Release channels (#17472)
-  * `906a857` (2026-12-19): Fix small support perimeter settings set on objects and modifiers (#18451)
-  * `b527c18` (2026-12-19): H3C split 2/5: slice against the hotends the rack holds, write slice_info (fixes 0502-4010) (#18404)
+  * `f9dab98` (2026-12-20): Fix wrinkled smooth normals (#18544)
+  * `d3cf1ab` (2026-12-20): Show the Bambu Lab H3C's AMS slots correctly in Device and calibration (#18052)
+  * `9861c80` (2026-12-20): Fix a wall's overhang speed and fan depending on which way it is printed (#18488)
 
 ---
 

@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-19 14:56:14",
+    "timestamp": "2026-12-20 15:10:47",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "59a25c9",
-                    "date": "2026-12-19",
-                    "message": "Add in-app updater with Stable and Pre-Release channels (#17472)"
+                    "sha": "f9dab98",
+                    "date": "2026-12-20",
+                    "message": "Fix wrinkled smooth normals (#18544)"
                 },
                 {
-                    "sha": "906a857",
-                    "date": "2026-12-19",
-                    "message": "Fix small support perimeter settings set on objects and modifiers (#18451)"
+                    "sha": "d3cf1ab",
+                    "date": "2026-12-20",
+                    "message": "Show the Bambu Lab H3C's AMS slots correctly in Device and calibration (#18052)"
                 },
                 {
-                    "sha": "b527c18",
-                    "date": "2026-12-19",
-                    "message": "H3C split 2/5: slice against the hotends the rack holds, write slice_info (fixes 0502-4010) (#18404)"
+                    "sha": "9861c80",
+                    "date": "2026-12-20",
+                    "message": "Fix a wall's overhang speed and fan depending on which way it is printed (#18488)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "How Variable Layer Height Settings Affect Print Speed and Detail",
+            "date": "2026-12-19",
+            "url": "https://3dprintingcanada.com/blogs/news/how-variable-layer-height-settings-affect-print-speed-and-detail"
+        },
         {
             "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
             "date": "2026-12-19",
@@ -77,14 +82,19 @@
             "title": "Layer separation: how to prevent and fix weak 3D print bonds",
             "date": "2026-12-14",
             "url": "https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds"
-        },
-        {
-            "title": "How to Adjust Top Layers to Remedy Pillowing Holes",
-            "date": "2026-12-13",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes"
         }
     ],
     "fact_checks": [
+        {
+            "title": "How Variable Layer Height Settings Affect Print Speed and Detail",
+            "date": "2026-12-19",
+            "url": "https://3dprintingcanada.com/blogs/news/how-variable-layer-height-settings-affect-print-speed-and-detail",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
             "date": "2026-12-19",
@@ -129,16 +139,6 @@
             "title": "Layer separation: how to prevent and fix weak 3D print bonds",
             "date": "2026-12-14",
             "url": "https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Adjust Top Layers to Remedy Pillowing Holes",
-            "date": "2026-12-13",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-adjust-top-layers-to-remedy-pillowing-holes",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
