@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-20 15:10:49`  
+> **Última Actualización Automática:** `2026-12-21 18:48:39`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Ironing in 3D Printing for Glass-Smooth Top Surfaces (`2026-12-20`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/ironing-in-3d-printing-for-glass-smooth-top-surfaces)
 
 ### ⚪ How Variable Layer Height Settings Affect Print Speed and Detail (`2026-12-19`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,31 +48,25 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change)
 
-### ⚪ Layer separation: how to prevent and fix weak 3D print bonds (`2026-12-14`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
 
 ### A. Snapmaker OrcaSlicer (Upstream Directo de Hardware)
 * **Versión Local Desplegada:** `v2.4.1`
-* **Último Release Oficial en GitHub:** `v2.4.2` *(Publicado: 2026-11-27)*
+* **Último Release Oficial en GitHub:** `v2.4.3` *(Publicado: 2026-12-21)*
 * **Estado:** 🚨 Actualización disponible en upstream
 * **Últimos Commits en Repositorio:**
+  * `4e2cec3` (2026-12-21): Merge release_2.4.3 into main (#1368)
   * `5e55489` (2026-12-01): feature revert the cache flags for linux. (#1316)
   * `455a4f8` (2026-11-30): Merge pull request #1314 from Snapmaker/ci/disable-flatpak-cache-gnome49
-  * `f394bed` (2026-11-30): ci(macos): unlink zstd during deps build instead of uninstalling it (#1237)
 
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `f9dab98` (2026-12-20): Fix wrinkled smooth normals (#18544)
-  * `d3cf1ab` (2026-12-20): Show the Bambu Lab H3C's AMS slots correctly in Device and calibration (#18052)
-  * `9861c80` (2026-12-20): Fix a wall's overhang speed and fan depending on which way it is printed (#18488)
+  * `4350a1d` (2026-12-21): Add Galician (gl) localization (#18553)
+  * `7bdc183` (2026-12-21): Show a Creality CFS in the full AMS layout with its filament levels (#17109)
+  * `b1c35e7` (2026-12-21): Ask the Machine Whether the Slicer Groups Filaments Onto Its Nozzles (#18559)
 
 ---
 

@@ -1,12 +1,17 @@
 {
-    "timestamp": "2026-12-20 15:10:47",
+    "timestamp": "2026-12-21 18:48:37",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
-            "latest_tag": "v2.4.2",
-            "release_name": "Snapmaker Orca V2.4.2 Release",
-            "published_at": "2026-11-27",
+            "latest_tag": "v2.4.3",
+            "release_name": "Snapmaker Orca V2.4.3 Release",
+            "published_at": "2026-12-21",
             "recent_commits": [
+                {
+                    "sha": "4e2cec3",
+                    "date": "2026-12-21",
+                    "message": "Merge release_2.4.3 into main (#1368)"
+                },
                 {
                     "sha": "5e55489",
                     "date": "2026-12-01",
@@ -16,15 +21,10 @@
                     "sha": "455a4f8",
                     "date": "2026-11-30",
                     "message": "Merge pull request #1314 from Snapmaker/ci/disable-flatpak-cache-gnome49"
-                },
-                {
-                    "sha": "f394bed",
-                    "date": "2026-11-30",
-                    "message": "ci(macos): unlink zstd during deps build instead of uninstalling it (#1237)"
                 }
             ],
             "status": "ok",
-            "html_url": "https://github.com/Snapmaker/OrcaSlicer/releases/tag/v2.4.2"
+            "html_url": "https://github.com/Snapmaker/OrcaSlicer/releases/tag/v2.4.3"
         },
         "OrcaSlicer/OrcaSlicer": {
             "repo": "OrcaSlicer/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "f9dab98",
-                    "date": "2026-12-20",
-                    "message": "Fix wrinkled smooth normals (#18544)"
+                    "sha": "4350a1d",
+                    "date": "2026-12-21",
+                    "message": "Add Galician (gl) localization (#18553)"
                 },
                 {
-                    "sha": "d3cf1ab",
-                    "date": "2026-12-20",
-                    "message": "Show the Bambu Lab H3C's AMS slots correctly in Device and calibration (#18052)"
+                    "sha": "7bdc183",
+                    "date": "2026-12-21",
+                    "message": "Show a Creality CFS in the full AMS layout with its filament levels (#17109)"
                 },
                 {
-                    "sha": "9861c80",
-                    "date": "2026-12-20",
-                    "message": "Fix a wall's overhang speed and fan depending on which way it is printed (#18488)"
+                    "sha": "b1c35e7",
+                    "date": "2026-12-21",
+                    "message": "Ask the Machine Whether the Slicer Groups Filaments Onto Its Nozzles (#18559)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Ironing in 3D Printing for Glass-Smooth Top Surfaces",
+            "date": "2026-12-20",
+            "url": "https://3dprintingcanada.com/blogs/news/ironing-in-3d-printing-for-glass-smooth-top-surfaces"
+        },
         {
             "title": "How Variable Layer Height Settings Affect Print Speed and Detail",
             "date": "2026-12-19",
@@ -77,14 +82,19 @@
             "title": "How to Find the Cause of Under-extrusion After a Filament Change",
             "date": "2026-12-15",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change"
-        },
-        {
-            "title": "Layer separation: how to prevent and fix weak 3D print bonds",
-            "date": "2026-12-14",
-            "url": "https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Ironing in 3D Printing for Glass-Smooth Top Surfaces",
+            "date": "2026-12-20",
+            "url": "https://3dprintingcanada.com/blogs/news/ironing-in-3d-printing-for-glass-smooth-top-surfaces",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How Variable Layer Height Settings Affect Print Speed and Detail",
             "date": "2026-12-19",
@@ -129,16 +139,6 @@
             "title": "How to Find the Cause of Under-extrusion After a Filament Change",
             "date": "2026-12-15",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Layer separation: how to prevent and fix weak 3D print bonds",
-            "date": "2026-12-14",
-            "url": "https://3dprintingcanada.com/blogs/news/layer-separation-how-to-prevent-and-fix-weak-3d-print-bonds",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
