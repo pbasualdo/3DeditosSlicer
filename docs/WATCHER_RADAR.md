@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-21 18:48:39`  
+> **Última Actualización Automática:** `2026-12-22 16:37:04`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Advanced filaments: compare materials, uses and trade-offs (`2026-12-22`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs)
 
 ### ⚪ Ironing in 3D Printing for Glass-Smooth Top Surfaces (`2026-12-20`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment)
 
-### ⚪ How to Find the Cause of Under-extrusion After a Filament Change (`2026-12-15`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `4350a1d` (2026-12-21): Add Galician (gl) localization (#18553)
-  * `7bdc183` (2026-12-21): Show a Creality CFS in the full AMS layout with its filament levels (#17109)
-  * `b1c35e7` (2026-12-21): Ask the Machine Whether the Slicer Groups Filaments Onto Its Nozzles (#18559)
+  * `32d01bd` (2026-12-22): Travel to the Type 1 tower when nothing else moves the head there (#18538)
+  * `fa21be1` (2026-12-22): Draw the bed as a textured build sheet in realistic view (#18571)
+  * `432a253` (2026-12-22): List bed types in the sidebar in the filament settings' order (#18577)
 
 ---
 

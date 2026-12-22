@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-21 18:48:37",
+    "timestamp": "2026-12-22 16:37:02",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "4350a1d",
-                    "date": "2026-12-21",
-                    "message": "Add Galician (gl) localization (#18553)"
+                    "sha": "32d01bd",
+                    "date": "2026-12-22",
+                    "message": "Travel to the Type 1 tower when nothing else moves the head there (#18538)"
                 },
                 {
-                    "sha": "7bdc183",
-                    "date": "2026-12-21",
-                    "message": "Show a Creality CFS in the full AMS layout with its filament levels (#17109)"
+                    "sha": "fa21be1",
+                    "date": "2026-12-22",
+                    "message": "Draw the bed as a textured build sheet in realistic view (#18571)"
                 },
                 {
-                    "sha": "b1c35e7",
-                    "date": "2026-12-21",
-                    "message": "Ask the Machine Whether the Slicer Groups Filaments Onto Its Nozzles (#18559)"
+                    "sha": "432a253",
+                    "date": "2026-12-22",
+                    "message": "List bed types in the sidebar in the filament settings' order (#18577)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Advanced filaments: compare materials, uses and trade-offs",
+            "date": "2026-12-22",
+            "url": "https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs"
+        },
         {
             "title": "Ironing in 3D Printing for Glass-Smooth Top Surfaces",
             "date": "2026-12-20",
@@ -77,14 +82,19 @@
             "title": "Extrusion System Components for Choosing the Right Equipment",
             "date": "2026-12-17",
             "url": "https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment"
-        },
-        {
-            "title": "How to Find the Cause of Under-extrusion After a Filament Change",
-            "date": "2026-12-15",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Advanced filaments: compare materials, uses and trade-offs",
+            "date": "2026-12-22",
+            "url": "https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Ironing in 3D Printing for Glass-Smooth Top Surfaces",
             "date": "2026-12-20",
@@ -129,16 +139,6 @@
             "title": "Extrusion System Components for Choosing the Right Equipment",
             "date": "2026-12-17",
             "url": "https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Find the Cause of Under-extrusion After a Filament Change",
-            "date": "2026-12-15",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-find-the-cause-of-under-extrusion-after-a-filament-change",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
