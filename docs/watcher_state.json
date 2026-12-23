@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-22 16:37:02",
+    "timestamp": "2026-12-23 16:28:00",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "32d01bd",
-                    "date": "2026-12-22",
-                    "message": "Travel to the Type 1 tower when nothing else moves the head there (#18538)"
+                    "sha": "0fb8bb2",
+                    "date": "2026-12-23",
+                    "message": "Find names with a dash when a hyphen is typed in the Speed Dial (#18620)"
                 },
                 {
-                    "sha": "fa21be1",
-                    "date": "2026-12-22",
-                    "message": "Draw the bed as a textured build sheet in realistic view (#18571)"
+                    "sha": "7c1008a",
+                    "date": "2026-12-23",
+                    "message": "Allow for MCUT's shift in the sweep's union volume check (#18608)"
                 },
                 {
-                    "sha": "432a253",
-                    "date": "2026-12-22",
-                    "message": "List bed types in the sidebar in the filament settings' order (#18577)"
+                    "sha": "1d28c2e",
+                    "date": "2026-12-23",
+                    "message": "Let the MCP use the Bed Shape dialog's asset pack menus (#18607)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
+            "date": "2026-12-22",
+            "url": "https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings"
+        },
         {
             "title": "Advanced filaments: compare materials, uses and trade-offs",
             "date": "2026-12-22",
@@ -77,14 +82,19 @@
             "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
             "date": "2026-12-17",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin"
-        },
-        {
-            "title": "Extrusion System Components for Choosing the Right Equipment",
-            "date": "2026-12-17",
-            "url": "https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
+            "date": "2026-12-22",
+            "url": "https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Advanced filaments: compare materials, uses and trade-offs",
             "date": "2026-12-22",
@@ -129,16 +139,6 @@
             "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
             "date": "2026-12-17",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Extrusion System Components for Choosing the Right Equipment",
-            "date": "2026-12-17",
-            "url": "https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",

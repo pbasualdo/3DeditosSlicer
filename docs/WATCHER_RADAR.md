@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-22 16:37:04`  
+> **Última Actualización Automática:** `2026-12-23 16:28:01`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Thin-Wall 3D Printing: Vase Mode Limits and Settings (`2026-12-22`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings)
 
 ### ⚪ Advanced filaments: compare materials, uses and trade-offs (`2026-12-22`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin)
 
-### ⚪ Extrusion System Components for Choosing the Right Equipment (`2026-12-17`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/extrusion-system-components-for-choosing-the-right-equipment)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `32d01bd` (2026-12-22): Travel to the Type 1 tower when nothing else moves the head there (#18538)
-  * `fa21be1` (2026-12-22): Draw the bed as a textured build sheet in realistic view (#18571)
-  * `432a253` (2026-12-22): List bed types in the sidebar in the filament settings' order (#18577)
+  * `0fb8bb2` (2026-12-23): Find names with a dash when a hyphen is typed in the Speed Dial (#18620)
+  * `7c1008a` (2026-12-23): Allow for MCUT's shift in the sweep's union volume check (#18608)
+  * `1d28c2e` (2026-12-23): Let the MCP use the Bed Shape dialog's asset pack menus (#18607)
 
 ---
 
