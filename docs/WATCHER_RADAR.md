@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-23 16:28:01`  
+> **Última Actualización Automática:** `2026-12-24 16:18:44`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ How to Tune Nozzle Size and Print Paths for Clear PETG (`2026-12-23`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg)
 
 ### ⚪ Thin-Wall 3D Printing: Vase Mode Limits and Settings (`2026-12-22`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles)
 
-### ⚪ How to Make Ergonomic Grip Parts with Fuzzy Skin (`2026-12-17`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -57,16 +57,16 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Último Release Oficial en GitHub:** `v2.4.3` *(Publicado: 2026-12-21)*
 * **Estado:** 🚨 Actualización disponible en upstream
 * **Últimos Commits en Repositorio:**
+  * `4f3c591` (2026-12-24): Merge release_2.5.0 into main (#1375)
   * `4e2cec3` (2026-12-21): Merge release_2.4.3 into main (#1368)
   * `5e55489` (2026-12-01): feature revert the cache flags for linux. (#1316)
-  * `455a4f8` (2026-11-30): Merge pull request #1314 from Snapmaker/ci/disable-flatpak-cache-gnome49
 
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
 * **Últimos Commits de Innovación:**
-  * `0fb8bb2` (2026-12-23): Find names with a dash when a hyphen is typed in the Speed Dial (#18620)
-  * `7c1008a` (2026-12-23): Allow for MCUT's shift in the sweep's union volume check (#18608)
-  * `1d28c2e` (2026-12-23): Let the MCP use the Bed Shape dialog's asset pack menus (#18607)
+  * `83483f6` (2026-12-24): Show the camera, layers, speed and chamber of Moonraker printers in the Device tab (#17747)
+  * `aa0927e` (2026-12-24): Let repository variables choose the issue bot's models (#18654)
+  * `aa50026` (2026-12-24): Close issues that wait for information unless it arrives (#18653)
 
 ---
 

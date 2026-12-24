@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23 16:28:00",
+    "timestamp": "2026-12-24 16:18:42",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -7,6 +7,11 @@
             "release_name": "Snapmaker Orca V2.4.3 Release",
             "published_at": "2026-12-21",
             "recent_commits": [
+                {
+                    "sha": "4f3c591",
+                    "date": "2026-12-24",
+                    "message": "Merge release_2.5.0 into main (#1375)"
+                },
                 {
                     "sha": "4e2cec3",
                     "date": "2026-12-21",
@@ -16,11 +21,6 @@
                     "sha": "5e55489",
                     "date": "2026-12-01",
                     "message": "feature revert the cache flags for linux. (#1316)"
-                },
-                {
-                    "sha": "455a4f8",
-                    "date": "2026-11-30",
-                    "message": "Merge pull request #1314 from Snapmaker/ci/disable-flatpak-cache-gnome49"
                 }
             ],
             "status": "ok",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
-                    "sha": "0fb8bb2",
-                    "date": "2026-12-23",
-                    "message": "Find names with a dash when a hyphen is typed in the Speed Dial (#18620)"
+                    "sha": "83483f6",
+                    "date": "2026-12-24",
+                    "message": "Show the camera, layers, speed and chamber of Moonraker printers in the Device tab (#17747)"
                 },
                 {
-                    "sha": "7c1008a",
-                    "date": "2026-12-23",
-                    "message": "Allow for MCUT's shift in the sweep's union volume check (#18608)"
+                    "sha": "aa0927e",
+                    "date": "2026-12-24",
+                    "message": "Let repository variables choose the issue bot's models (#18654)"
                 },
                 {
-                    "sha": "1d28c2e",
-                    "date": "2026-12-23",
-                    "message": "Let the MCP use the Bed Shape dialog's asset pack menus (#18607)"
+                    "sha": "aa50026",
+                    "date": "2026-12-24",
+                    "message": "Close issues that wait for information unless it arrives (#18653)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
+            "date": "2026-12-23",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg"
+        },
         {
             "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
             "date": "2026-12-22",
@@ -77,14 +82,19 @@
             "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
             "date": "2026-12-19",
             "url": "https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles"
-        },
-        {
-            "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
-            "date": "2026-12-17",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin"
         }
     ],
     "fact_checks": [
+        {
+            "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
+            "date": "2026-12-23",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
             "date": "2026-12-22",
@@ -129,16 +139,6 @@
             "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
             "date": "2026-12-19",
             "url": "https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Make Ergonomic Grip Parts with Fuzzy Skin",
-            "date": "2026-12-17",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-make-ergonomic-grip-parts-with-fuzzy-skin",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
