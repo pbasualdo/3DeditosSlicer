@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-24 16:18:42",
+    "timestamp": "2026-12-25 16:26:49",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,6 +33,11 @@
             "published_at": "2026-12-14",
             "recent_commits": [
                 {
+                    "sha": "db9ef46",
+                    "date": "2026-12-24",
+                    "message": "fix prim tower brim z-fighting (#18614)"
+                },
+                {
                     "sha": "83483f6",
                     "date": "2026-12-24",
                     "message": "Show the camera, layers, speed and chamber of Moonraker printers in the Device tab (#17747)"
@@ -41,11 +46,6 @@
                     "sha": "aa0927e",
                     "date": "2026-12-24",
                     "message": "Let repository variables choose the issue bot's models (#18654)"
-                },
-                {
-                    "sha": "aa50026",
-                    "date": "2026-12-24",
-                    "message": "Close issues that wait for information unless it arrives (#18653)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Hygrometer Readings in a Dry Box: How to Get Accurate Results",
+            "date": "2026-12-24",
+            "url": "https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results"
+        },
         {
             "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
             "date": "2026-12-23",
@@ -77,14 +82,19 @@
             "title": "How Variable Layer Height Settings Affect Print Speed and Detail",
             "date": "2026-12-19",
             "url": "https://3dprintingcanada.com/blogs/news/how-variable-layer-height-settings-affect-print-speed-and-detail"
-        },
-        {
-            "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
-            "date": "2026-12-19",
-            "url": "https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Hygrometer Readings in a Dry Box: How to Get Accurate Results",
+            "date": "2026-12-24",
+            "url": "https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
             "date": "2026-12-23",
@@ -129,16 +139,6 @@
             "title": "How Variable Layer Height Settings Affect Print Speed and Detail",
             "date": "2026-12-19",
             "url": "https://3dprintingcanada.com/blogs/news/how-variable-layer-height-settings-affect-print-speed-and-detail",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Monochrome LCD Lifespan and How to Fix Protector Bubbles",
-            "date": "2026-12-19",
-            "url": "https://3dprintingcanada.com/blogs/news/monochrome-lcd-lifespan-and-how-to-fix-protector-bubbles",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
