@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-26 15:37:22`  
+> **Última Actualización Automática:** `2026-12-27 15:59:15`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ High strength drone frame filament: compare material options (`2026-12-27`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/high-strength-drone-frame-filament-compare-material-options)
 
 ### ⚪ How to Rebuild Discontinued Plastic Parts Through Reverse Engineering (`2026-12-25`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs)
 
-### ⚪ Ironing in 3D Printing for Glass-Smooth Top Surfaces (`2026-12-20`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/ironing-in-3d-printing-for-glass-smooth-top-surfaces)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -62,11 +62,11 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
   * `5e55489` (2026-12-01): feature revert the cache flags for linux. (#1316)
 
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
-* **Último Release Global:** `v2.5.4` *(Publicado: 2026-12-14)*
+* **Último Release Global:** `v2.5.5` *(Publicado: 2026-12-27)*
 * **Últimos Commits de Innovación:**
-  * `01c27ed` (2026-12-26): Fix macOS build stopping at packaging when the deps are outside the source tree (#18693)
-  * `47622d3` (2026-12-26): Edit the toolhead each lane feeds in a dialog (#18622)
-  * `4a1c855` (2026-12-26): Rack printers: flush on a hotend swap, hotend order, fan 10 and Bambu filament ids (#18239)
+  * `9b295ed` (2026-12-27): Fix the width of a dropdown list after its combo box was resized (#18676)
+  * `07a536b` (2026-12-26): Fix solid infill printed over Arachne walls on some layers (#18675)
+  * `1d61570` (2026-12-26): Add mouse scrolling and click navigation to the G-code text view (#17171)
 
 ---
 

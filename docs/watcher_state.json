@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26 15:37:20",
+    "timestamp": "2026-12-27 15:59:13",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -28,31 +28,36 @@
         },
         "OrcaSlicer/OrcaSlicer": {
             "repo": "OrcaSlicer/OrcaSlicer",
-            "latest_tag": "v2.5.4",
-            "release_name": "OrcaSlicer V2.5.4 Official Release",
-            "published_at": "2026-12-14",
+            "latest_tag": "v2.5.5",
+            "release_name": "OrcaSlicer V2.5.5 Official Release",
+            "published_at": "2026-12-27",
             "recent_commits": [
                 {
-                    "sha": "01c27ed",
-                    "date": "2026-12-26",
-                    "message": "Fix macOS build stopping at packaging when the deps are outside the source tree (#18693)"
+                    "sha": "9b295ed",
+                    "date": "2026-12-27",
+                    "message": "Fix the width of a dropdown list after its combo box was resized (#18676)"
                 },
                 {
-                    "sha": "47622d3",
+                    "sha": "07a536b",
                     "date": "2026-12-26",
-                    "message": "Edit the toolhead each lane feeds in a dialog (#18622)"
+                    "message": "Fix solid infill printed over Arachne walls on some layers (#18675)"
                 },
                 {
-                    "sha": "4a1c855",
+                    "sha": "1d61570",
                     "date": "2026-12-26",
-                    "message": "Rack printers: flush on a hotend swap, hotend order, fan 10 and Bambu filament ids (#18239)"
+                    "message": "Add mouse scrolling and click navigation to the G-code text view (#17171)"
                 }
             ],
             "status": "ok",
-            "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4"
+            "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5"
         }
     },
     "trends": [
+        {
+            "title": "High strength drone frame filament: compare material options",
+            "date": "2026-12-27",
+            "url": "https://3dprintingcanada.com/blogs/news/high-strength-drone-frame-filament-compare-material-options"
+        },
         {
             "title": "How to Rebuild Discontinued Plastic Parts Through Reverse Engineering",
             "date": "2026-12-25",
@@ -77,14 +82,19 @@
             "title": "Advanced filaments: compare materials, uses and trade-offs",
             "date": "2026-12-22",
             "url": "https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs"
-        },
-        {
-            "title": "Ironing in 3D Printing for Glass-Smooth Top Surfaces",
-            "date": "2026-12-20",
-            "url": "https://3dprintingcanada.com/blogs/news/ironing-in-3d-printing-for-glass-smooth-top-surfaces"
         }
     ],
     "fact_checks": [
+        {
+            "title": "High strength drone frame filament: compare material options",
+            "date": "2026-12-27",
+            "url": "https://3dprintingcanada.com/blogs/news/high-strength-drone-frame-filament-compare-material-options",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How to Rebuild Discontinued Plastic Parts Through Reverse Engineering",
             "date": "2026-12-25",
@@ -129,16 +139,6 @@
             "title": "Advanced filaments: compare materials, uses and trade-offs",
             "date": "2026-12-22",
             "url": "https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Ironing in 3D Printing for Glass-Smooth Top Surfaces",
-            "date": "2026-12-20",
-            "url": "https://3dprintingcanada.com/blogs/news/ironing-in-3d-printing-for-glass-smooth-top-surfaces",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
