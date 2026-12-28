@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27 15:59:13",
+    "timestamp": "2026-12-28 19:56:14",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-27",
             "recent_commits": [
                 {
-                    "sha": "9b295ed",
-                    "date": "2026-12-27",
-                    "message": "Fix the width of a dropdown list after its combo box was resized (#18676)"
+                    "sha": "fc032a1",
+                    "date": "2026-12-28",
+                    "message": "Lift the nozzle off a finished object when the remaining ones are excluded (#18670)"
                 },
                 {
-                    "sha": "07a536b",
-                    "date": "2026-12-26",
-                    "message": "Fix solid infill printed over Arachne walls on some layers (#18675)"
+                    "sha": "0c4d8d1",
+                    "date": "2026-12-28",
+                    "message": "Skip the test upload before a LAN send to a Moonraker printer (#18720)"
                 },
                 {
-                    "sha": "1d61570",
-                    "date": "2026-12-26",
-                    "message": "Add mouse scrolling and click navigation to the G-code text view (#17171)"
+                    "sha": "a13fdf0",
+                    "date": "2026-12-28",
+                    "message": "Fix remaining time falling behind with arc fitting and filament changes (#18714)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "How to Reduce Warping During Resin Print Post-Curing",
+            "date": "2026-12-28",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-reduce-warping-during-resin-print-post-curing"
+        },
         {
             "title": "High strength drone frame filament: compare material options",
             "date": "2026-12-27",
@@ -77,14 +82,19 @@
             "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
             "date": "2026-12-22",
             "url": "https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings"
-        },
-        {
-            "title": "Advanced filaments: compare materials, uses and trade-offs",
-            "date": "2026-12-22",
-            "url": "https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs"
         }
     ],
     "fact_checks": [
+        {
+            "title": "How to Reduce Warping During Resin Print Post-Curing",
+            "date": "2026-12-28",
+            "url": "https://3dprintingcanada.com/blogs/news/how-to-reduce-warping-during-resin-print-post-curing",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "High strength drone frame filament: compare material options",
             "date": "2026-12-27",
@@ -129,16 +139,6 @@
             "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
             "date": "2026-12-22",
             "url": "https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Advanced filaments: compare materials, uses and trade-offs",
-            "date": "2026-12-22",
-            "url": "https://3dprintingcanada.com/blogs/news/advanced-filaments-compare-materials-uses-and-trade-offs",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
