@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-28 19:56:15`  
+> **Última Actualización Automática:** `2026-12-29 17:04:59`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Nylon vs Acetal POM for Gears: Which Material Fits (`2026-12-28`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/nylon-vs-acetal-pom-for-gears-which-material-fits)
 
 ### ⚪ How to Reduce Warping During Resin Print Post-Curing (`2026-12-28`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg)
 
-### ⚪ Thin-Wall 3D Printing: Vase Mode Limits and Settings (`2026-12-22`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.5` *(Publicado: 2026-12-27)*
 * **Últimos Commits de Innovación:**
-  * `fc032a1` (2026-12-28): Lift the nozzle off a finished object when the remaining ones are excluded (#18670)
-  * `0c4d8d1` (2026-12-28): Skip the test upload before a LAN send to a Moonraker printer (#18720)
-  * `a13fdf0` (2026-12-28): Fix remaining time falling behind with arc fitting and filament changes (#18714)
+  * `940f2cb` (2026-12-29): Keep the full shell behind painted top and bottom surfaces (#18759)
+  * `a87172d` (2026-12-29): Fix decimals, backslashes, alignment and spacing of the infill rotati… (#18762)
+  * `a82e457` (2026-12-29): Fix Arachne missing inner contour cap at limited transition junctions (#18635) (#18662)
 
 ---
 

@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28 19:56:14",
+    "timestamp": "2026-12-29 17:04:56",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-27",
             "recent_commits": [
                 {
-                    "sha": "fc032a1",
-                    "date": "2026-12-28",
-                    "message": "Lift the nozzle off a finished object when the remaining ones are excluded (#18670)"
+                    "sha": "940f2cb",
+                    "date": "2026-12-29",
+                    "message": "Keep the full shell behind painted top and bottom surfaces (#18759)"
                 },
                 {
-                    "sha": "0c4d8d1",
-                    "date": "2026-12-28",
-                    "message": "Skip the test upload before a LAN send to a Moonraker printer (#18720)"
+                    "sha": "a87172d",
+                    "date": "2026-12-29",
+                    "message": "Fix decimals, backslashes, alignment and spacing of the infill rotati… (#18762)"
                 },
                 {
-                    "sha": "a13fdf0",
-                    "date": "2026-12-28",
-                    "message": "Fix remaining time falling behind with arc fitting and filament changes (#18714)"
+                    "sha": "a82e457",
+                    "date": "2026-12-29",
+                    "message": "Fix Arachne missing inner contour cap at limited transition junctions (#18635) (#18662)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Nylon vs Acetal POM for Gears: Which Material Fits",
+            "date": "2026-12-28",
+            "url": "https://3dprintingcanada.com/blogs/news/nylon-vs-acetal-pom-for-gears-which-material-fits"
+        },
         {
             "title": "How to Reduce Warping During Resin Print Post-Curing",
             "date": "2026-12-28",
@@ -77,14 +82,19 @@
             "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
             "date": "2026-12-23",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg"
-        },
-        {
-            "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
-            "date": "2026-12-22",
-            "url": "https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Nylon vs Acetal POM for Gears: Which Material Fits",
+            "date": "2026-12-28",
+            "url": "https://3dprintingcanada.com/blogs/news/nylon-vs-acetal-pom-for-gears-which-material-fits",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "How to Reduce Warping During Resin Print Post-Curing",
             "date": "2026-12-28",
@@ -129,16 +139,6 @@
             "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
             "date": "2026-12-23",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Thin-Wall 3D Printing: Vase Mode Limits and Settings",
-            "date": "2026-12-22",
-            "url": "https://3dprintingcanada.com/blogs/news/thin-wall-3d-printing-vase-mode-limits-and-settings",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
