@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29 17:04:56",
+    "timestamp": "2026-12-30 20:08:38",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-27",
             "recent_commits": [
                 {
-                    "sha": "940f2cb",
-                    "date": "2026-12-29",
-                    "message": "Keep the full shell behind painted top and bottom surfaces (#18759)"
+                    "sha": "85bb7fc",
+                    "date": "2026-12-30",
+                    "message": "Remove unnecessary punctuation translations (#18173)"
                 },
                 {
-                    "sha": "a87172d",
-                    "date": "2026-12-29",
-                    "message": "Fix decimals, backslashes, alignment and spacing of the infill rotati… (#18762)"
+                    "sha": "4337ba4",
+                    "date": "2026-12-30",
+                    "message": "Add unit translations to GCodeView window (#18182)"
                 },
                 {
-                    "sha": "a82e457",
-                    "date": "2026-12-29",
-                    "message": "Fix Arachne missing inner contour cap at limited transition junctions (#18635) (#18662)"
+                    "sha": "b785910",
+                    "date": "2026-12-30",
+                    "message": "Add missing weight translations (#18183)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Ergonomic Handle Custom Grip 3D Scanning for Hand-Fitted Handles",
+            "date": "2026-12-29",
+            "url": "https://3dprintingcanada.com/blogs/news/ergonomic-handle-custom-grip-3d-scanning-for-hand-fitted-handles"
+        },
         {
             "title": "Nylon vs Acetal POM for Gears: Which Material Fits",
             "date": "2026-12-28",
@@ -77,14 +82,19 @@
             "title": "Hygrometer Readings in a Dry Box: How to Get Accurate Results",
             "date": "2026-12-24",
             "url": "https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results"
-        },
-        {
-            "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
-            "date": "2026-12-23",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Ergonomic Handle Custom Grip 3D Scanning for Hand-Fitted Handles",
+            "date": "2026-12-29",
+            "url": "https://3dprintingcanada.com/blogs/news/ergonomic-handle-custom-grip-3d-scanning-for-hand-fitted-handles",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Nylon vs Acetal POM for Gears: Which Material Fits",
             "date": "2026-12-28",
@@ -129,16 +139,6 @@
             "title": "Hygrometer Readings in a Dry Box: How to Get Accurate Results",
             "date": "2026-12-24",
             "url": "https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "How to Tune Nozzle Size and Print Paths for Clear PETG",
-            "date": "2026-12-23",
-            "url": "https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",

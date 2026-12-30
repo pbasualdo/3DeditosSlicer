@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-29 17:04:59`  
+> **Última Actualización Automática:** `2026-12-30 20:08:40`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Ergonomic Handle Custom Grip 3D Scanning for Hand-Fitted Handles (`2026-12-29`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/ergonomic-handle-custom-grip-3d-scanning-for-hand-fitted-handles)
 
 ### ⚪ Nylon vs Acetal POM for Gears: Which Material Fits (`2026-12-28`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results)
 
-### ⚪ How to Tune Nozzle Size and Print Paths for Clear PETG (`2026-12-23`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-tune-nozzle-size-and-print-paths-for-clear-petg)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.5` *(Publicado: 2026-12-27)*
 * **Últimos Commits de Innovación:**
-  * `940f2cb` (2026-12-29): Keep the full shell behind painted top and bottom surfaces (#18759)
-  * `a87172d` (2026-12-29): Fix decimals, backslashes, alignment and spacing of the infill rotati… (#18762)
-  * `a82e457` (2026-12-29): Fix Arachne missing inner contour cap at limited transition junctions (#18635) (#18662)
+  * `85bb7fc` (2026-12-30): Remove unnecessary punctuation translations (#18173)
+  * `4337ba4` (2026-12-30): Add unit translations to GCodeView window (#18182)
+  * `b785910` (2026-12-30): Add missing weight translations (#18183)
 
 ---
 
