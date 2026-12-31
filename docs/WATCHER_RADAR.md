@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-30 20:08:40`  
+> **Última Actualización Automática:** `2026-12-31 17:04:47`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -11,6 +11,12 @@ Este reporte es generado de forma continua por el Watcher autónomo de `3Deditos
 ## 🛡️ 1. Filtro de Fact-Check & Validación Pre-Ingesta
 
 Antes de incorporar cualquier técnica o consejo a las reglas oficiales de taller (`docs/DFAM_ENGINEERING_RULES.md`), el sistema evalúa la física del polímero y los límites del hardware:
+
+### ⚪ Marine environment salt water resistant filament by application (`2026-12-30`)
+* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
+* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
+* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
+* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/marine-environment-salt-water-resistant-filament-by-application)
 
 ### ⚪ Ergonomic Handle Custom Grip 3D Scanning for Hand-Fitted Handles (`2026-12-29`)
 * **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
@@ -42,12 +48,6 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 * **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
 * **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/how-to-rebuild-discontinued-plastic-parts-through-reverse-engineering)
 
-### ⚪ Hygrometer Readings in a Dry Box: How to Get Accurate Results (`2026-12-24`)
-* **Categoría:** `Novedades & DfAM` | **Veredicto:** `EN_REVISION`
-* **Fundamento Científico:** Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.
-* **Acción para 3DEDITOS:** *En seguimiento de telemetría.*
-* **Fuente:** [Leer artículo original](https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results)
-
 ---
 
 ## 🔍 2. Monitor de Software & Upstream (Slicers)
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.5` *(Publicado: 2026-12-27)*
 * **Últimos Commits de Innovación:**
-  * `85bb7fc` (2026-12-30): Remove unnecessary punctuation translations (#18173)
-  * `4337ba4` (2026-12-30): Add unit translations to GCodeView window (#18182)
-  * `b785910` (2026-12-30): Add missing weight translations (#18183)
+  * `a9dd148` (2026-12-31): Fix the text size and button alignment in the Device tab's rack views (#18871)
+  * `44ce77a` (2026-12-31): CAD: keep the replay cache valid after meshing an imported body (#18475)
+  * `0affd4d` (2026-12-31): Fix the Create Printer check in the MCP sweep (#18873)
 
 ---
 

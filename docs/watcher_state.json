@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-30 20:08:38",
+    "timestamp": "2026-12-31 17:04:46",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-27",
             "recent_commits": [
                 {
-                    "sha": "85bb7fc",
-                    "date": "2026-12-30",
-                    "message": "Remove unnecessary punctuation translations (#18173)"
+                    "sha": "a9dd148",
+                    "date": "2026-12-31",
+                    "message": "Fix the text size and button alignment in the Device tab's rack views (#18871)"
                 },
                 {
-                    "sha": "4337ba4",
-                    "date": "2026-12-30",
-                    "message": "Add unit translations to GCodeView window (#18182)"
+                    "sha": "44ce77a",
+                    "date": "2026-12-31",
+                    "message": "CAD: keep the replay cache valid after meshing an imported body (#18475)"
                 },
                 {
-                    "sha": "b785910",
-                    "date": "2026-12-30",
-                    "message": "Add missing weight translations (#18183)"
+                    "sha": "0affd4d",
+                    "date": "2026-12-31",
+                    "message": "Fix the Create Printer check in the MCP sweep (#18873)"
                 }
             ],
             "status": "ok",
@@ -53,6 +53,11 @@
         }
     },
     "trends": [
+        {
+            "title": "Marine environment salt water resistant filament by application",
+            "date": "2026-12-30",
+            "url": "https://3dprintingcanada.com/blogs/news/marine-environment-salt-water-resistant-filament-by-application"
+        },
         {
             "title": "Ergonomic Handle Custom Grip 3D Scanning for Hand-Fitted Handles",
             "date": "2026-12-29",
@@ -77,14 +82,19 @@
             "title": "How to Rebuild Discontinued Plastic Parts Through Reverse Engineering",
             "date": "2026-12-25",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-rebuild-discontinued-plastic-parts-through-reverse-engineering"
-        },
-        {
-            "title": "Hygrometer Readings in a Dry Box: How to Get Accurate Results",
-            "date": "2026-12-24",
-            "url": "https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results"
         }
     ],
     "fact_checks": [
+        {
+            "title": "Marine environment salt water resistant filament by application",
+            "date": "2026-12-30",
+            "url": "https://3dprintingcanada.com/blogs/news/marine-environment-salt-water-resistant-filament-by-application",
+            "verdict": "EN_REVISION",
+            "verdict_icon": "⚪",
+            "category": "Novedades & DfAM",
+            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
+            "action": "En seguimiento de telemetría."
+        },
         {
             "title": "Ergonomic Handle Custom Grip 3D Scanning for Hand-Fitted Handles",
             "date": "2026-12-29",
@@ -129,16 +139,6 @@
             "title": "How to Rebuild Discontinued Plastic Parts Through Reverse Engineering",
             "date": "2026-12-25",
             "url": "https://3dprintingcanada.com/blogs/news/how-to-rebuild-discontinued-plastic-parts-through-reverse-engineering",
-            "verdict": "EN_REVISION",
-            "verdict_icon": "⚪",
-            "category": "Novedades & DfAM",
-            "scientific_basis": "Publicación general evaluada para compatibilidad con la cinemática de la Snapmaker U1.",
-            "action": "En seguimiento de telemetría."
-        },
-        {
-            "title": "Hygrometer Readings in a Dry Box: How to Get Accurate Results",
-            "date": "2026-12-24",
-            "url": "https://3dprintingcanada.com/blogs/news/hygrometer-readings-in-a-dry-box-how-to-get-accurate-results",
             "verdict": "EN_REVISION",
             "verdict_icon": "⚪",
             "category": "Novedades & DfAM",
