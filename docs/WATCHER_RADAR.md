@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2026-12-31 17:04:47`  
+> **Última Actualización Automática:** `2027-01-01 17:15:02`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.5` *(Publicado: 2026-12-27)*
 * **Últimos Commits de Innovación:**
-  * `a9dd148` (2026-12-31): Fix the text size and button alignment in the Device tab's rack views (#18871)
-  * `44ce77a` (2026-12-31): CAD: keep the replay cache valid after meshing an imported body (#18475)
-  * `0affd4d` (2026-12-31): Fix the Create Printer check in the MCP sweep (#18873)
+  * `4b12f9c` (2027-01-01): Validate a percentage line width against the nozzle its limit uses (#16081)
+  * `35f76e8` (2026-12-31): Speed up seam visibility (#18867)
+  * `8addc4b` (2026-12-31): Speed up seam alignment (#18866)
 
 ---
 
