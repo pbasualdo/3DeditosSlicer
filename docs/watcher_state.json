@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01 17:15:00",
+    "timestamp": "2027-01-02 16:06:01",
     "repos": {
         "Snapmaker/OrcaSlicer": {
             "repo": "Snapmaker/OrcaSlicer",
@@ -33,19 +33,19 @@
             "published_at": "2026-12-27",
             "recent_commits": [
                 {
-                    "sha": "4b12f9c",
+                    "sha": "7c07923",
+                    "date": "2027-01-02",
+                    "message": "Fix the build plate list when a printer's profile leaves plates out (#18806)"
+                },
+                {
+                    "sha": "03502bd",
+                    "date": "2027-01-02",
+                    "message": "Let infill rotation templates set the value that the next instruction starts from (#18912)"
+                },
+                {
+                    "sha": "da072ad",
                     "date": "2027-01-01",
-                    "message": "Validate a percentage line width against the nozzle its limit uses (#16081)"
-                },
-                {
-                    "sha": "35f76e8",
-                    "date": "2026-12-31",
-                    "message": "Speed up seam visibility (#18867)"
-                },
-                {
-                    "sha": "8addc4b",
-                    "date": "2026-12-31",
-                    "message": "Speed up seam alignment (#18866)"
+                    "message": "Fix UI typos (#18881)"
                 }
             ],
             "status": "ok",

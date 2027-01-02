@@ -1,5 +1,5 @@
 # 📡 3DEDITOS // Radar Diario de Tendencias Técnicas & Watcher DfAM
-> **Última Actualización Automática:** `2027-01-01 17:15:02`  
+> **Última Actualización Automática:** `2027-01-02 16:06:02`  
 > **Frecuencia:** Diaria (`0 9 * * *` UTC)  
 > **Especialista:** 3DEDITOS  
 > **Estado de la Suite Local:** **🟢 100% OPERATIVA**
@@ -64,9 +64,9 @@ Antes de incorporar cualquier técnica o consejo a las reglas oficiales de talle
 ### B. Mainline OrcaSlicer (Vanguardia Global de Algoritmos)
 * **Último Release Global:** `v2.5.5` *(Publicado: 2026-12-27)*
 * **Últimos Commits de Innovación:**
-  * `4b12f9c` (2027-01-01): Validate a percentage line width against the nozzle its limit uses (#16081)
-  * `35f76e8` (2026-12-31): Speed up seam visibility (#18867)
-  * `8addc4b` (2026-12-31): Speed up seam alignment (#18866)
+  * `7c07923` (2027-01-02): Fix the build plate list when a printer's profile leaves plates out (#18806)
+  * `03502bd` (2027-01-02): Let infill rotation templates set the value that the next instruction starts from (#18912)
+  * `da072ad` (2027-01-01): Fix UI typos (#18881)
 
 ---
 
